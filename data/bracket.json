@@ -1,0 +1,514 @@
+[
+  {
+    "round": "Round of 32",
+    "match": "M73",
+    "date": "2026-06-28",
+    "time": "19:00",
+    "home": {
+      "placeholder": "2A",
+      "from_match": null
+    },
+    "away": {
+      "placeholder": "2B",
+      "from_match": null
+    },
+    "winner_to": "M90",
+    "loser_to": null
+  },
+  {
+    "round": "Round of 32",
+    "match": "M74",
+    "date": "2026-06-29",
+    "time": "20:30",
+    "home": {
+      "placeholder": "1E",
+      "from_match": null
+    },
+    "away": {
+      "placeholder": "3ABCDF",
+      "from_match": null
+    },
+    "winner_to": "M89",
+    "loser_to": null
+  },
+  {
+    "round": "Round of 32",
+    "match": "M75",
+    "date": "2026-06-30",
+    "time": "01:00",
+    "home": {
+      "placeholder": "1F",
+      "from_match": null
+    },
+    "away": {
+      "placeholder": "2C",
+      "from_match": null
+    },
+    "winner_to": "M90",
+    "loser_to": null
+  },
+  {
+    "round": "Round of 32",
+    "match": "M76",
+    "date": "2026-06-29",
+    "time": "17:00",
+    "home": {
+      "placeholder": "1C",
+      "from_match": null
+    },
+    "away": {
+      "placeholder": "2F",
+      "from_match": null
+    },
+    "winner_to": "M91",
+    "loser_to": null
+  },
+  {
+    "round": "Round of 32",
+    "match": "M77",
+    "date": "2026-06-30",
+    "time": "21:00",
+    "home": {
+      "placeholder": "1I",
+      "from_match": null
+    },
+    "away": {
+      "placeholder": "3CDFGH",
+      "from_match": null
+    },
+    "winner_to": "M89",
+    "loser_to": null
+  },
+  {
+    "round": "Round of 32",
+    "match": "M78",
+    "date": "2026-06-30",
+    "time": "17:00",
+    "home": {
+      "placeholder": "2E",
+      "from_match": null
+    },
+    "away": {
+      "placeholder": "2I",
+      "from_match": null
+    },
+    "winner_to": "M91",
+    "loser_to": null
+  },
+  {
+    "round": "Round of 32",
+    "match": "M79",
+    "date": "2026-07-01",
+    "time": "01:00",
+    "home": {
+      "placeholder": "1A",
+      "from_match": null
+    },
+    "away": {
+      "placeholder": "3CEFHI",
+      "from_match": null
+    },
+    "winner_to": "M92",
+    "loser_to": null
+  },
+  {
+    "round": "Round of 32",
+    "match": "M80",
+    "date": "2026-07-01",
+    "time": "16:00",
+    "home": {
+      "placeholder": "1L",
+      "from_match": null
+    },
+    "away": {
+      "placeholder": "3EHIJK",
+      "from_match": null
+    },
+    "winner_to": "M92",
+    "loser_to": null
+  },
+  {
+    "round": "Round of 32",
+    "match": "M81",
+    "date": "2026-07-02",
+    "time": "00:00",
+    "home": {
+      "placeholder": "1D",
+      "from_match": null
+    },
+    "away": {
+      "placeholder": "3BEFIJ",
+      "from_match": null
+    },
+    "winner_to": "M94",
+    "loser_to": null
+  },
+  {
+    "round": "Round of 32",
+    "match": "M82",
+    "date": "2026-07-01",
+    "time": "20:00",
+    "home": {
+      "placeholder": "1G",
+      "from_match": null
+    },
+    "away": {
+      "placeholder": "3AEHIJ",
+      "from_match": null
+    },
+    "winner_to": "M94",
+    "loser_to": null
+  },
+  {
+    "round": "Round of 32",
+    "match": "M83",
+    "date": "2026-07-02",
+    "time": "23:00",
+    "home": {
+      "placeholder": "2K",
+      "from_match": null
+    },
+    "away": {
+      "placeholder": "2L",
+      "from_match": null
+    },
+    "winner_to": "M93",
+    "loser_to": null
+  },
+  {
+    "round": "Round of 32",
+    "match": "M84",
+    "date": "2026-07-02",
+    "time": "19:00",
+    "home": {
+      "placeholder": "1H",
+      "from_match": null
+    },
+    "away": {
+      "placeholder": "2J",
+      "from_match": null
+    },
+    "winner_to": "M93",
+    "loser_to": null
+  },
+  {
+    "round": "Round of 32",
+    "match": "M85",
+    "date": "2026-07-03",
+    "time": "03:00",
+    "home": {
+      "placeholder": "1B",
+      "from_match": null
+    },
+    "away": {
+      "placeholder": "3EFGIJ",
+      "from_match": null
+    },
+    "winner_to": "M96",
+    "loser_to": null
+  },
+  {
+    "round": "Round of 32",
+    "match": "M86",
+    "date": "2026-07-03",
+    "time": "22:00",
+    "home": {
+      "placeholder": "1J",
+      "from_match": null
+    },
+    "away": {
+      "placeholder": "2H",
+      "from_match": null
+    },
+    "winner_to": "M95",
+    "loser_to": null
+  },
+  {
+    "round": "Round of 32",
+    "match": "M87",
+    "date": "2026-07-04",
+    "time": "01:30",
+    "home": {
+      "placeholder": "1K",
+      "from_match": null
+    },
+    "away": {
+      "placeholder": "3DEIJL",
+      "from_match": null
+    },
+    "winner_to": "M96",
+    "loser_to": null
+  },
+  {
+    "round": "Round of 32",
+    "match": "M88",
+    "date": "2026-07-03",
+    "time": "18:00",
+    "home": {
+      "placeholder": "2D",
+      "from_match": null
+    },
+    "away": {
+      "placeholder": "2G",
+      "from_match": null
+    },
+    "winner_to": "M95",
+    "loser_to": null
+  },
+  {
+    "round": "Round of 16",
+    "match": "M89",
+    "date": "2026-07-04",
+    "time": "21:00",
+    "home": {
+      "placeholder": "W74",
+      "from_match": "M74"
+    },
+    "away": {
+      "placeholder": "W77",
+      "from_match": "M77"
+    },
+    "winner_to": "M97",
+    "loser_to": null
+  },
+  {
+    "round": "Round of 16",
+    "match": "M90",
+    "date": "2026-07-04",
+    "time": "17:00",
+    "home": {
+      "placeholder": "W73",
+      "from_match": "M73"
+    },
+    "away": {
+      "placeholder": "W75",
+      "from_match": "M75"
+    },
+    "winner_to": "M97",
+    "loser_to": null
+  },
+  {
+    "round": "Round of 16",
+    "match": "M91",
+    "date": "2026-07-05",
+    "time": "20:00",
+    "home": {
+      "placeholder": "W76",
+      "from_match": "M76"
+    },
+    "away": {
+      "placeholder": "W78",
+      "from_match": "M78"
+    },
+    "winner_to": "M99",
+    "loser_to": null
+  },
+  {
+    "round": "Round of 16",
+    "match": "M92",
+    "date": "2026-07-06",
+    "time": "00:00",
+    "home": {
+      "placeholder": "W79",
+      "from_match": "M79"
+    },
+    "away": {
+      "placeholder": "W80",
+      "from_match": "M80"
+    },
+    "winner_to": "M99",
+    "loser_to": null
+  },
+  {
+    "round": "Round of 16",
+    "match": "M93",
+    "date": "2026-07-06",
+    "time": "19:00",
+    "home": {
+      "placeholder": "W83",
+      "from_match": "M83"
+    },
+    "away": {
+      "placeholder": "W84",
+      "from_match": "M84"
+    },
+    "winner_to": "M98",
+    "loser_to": null
+  },
+  {
+    "round": "Round of 16",
+    "match": "M94",
+    "date": "2026-07-07",
+    "time": "00:00",
+    "home": {
+      "placeholder": "W81",
+      "from_match": "M81"
+    },
+    "away": {
+      "placeholder": "W82",
+      "from_match": "M82"
+    },
+    "winner_to": "M98",
+    "loser_to": null
+  },
+  {
+    "round": "Round of 16",
+    "match": "M95",
+    "date": "2026-07-07",
+    "time": "16:00",
+    "home": {
+      "placeholder": "W86",
+      "from_match": "M86"
+    },
+    "away": {
+      "placeholder": "W88",
+      "from_match": "M88"
+    },
+    "winner_to": "M100",
+    "loser_to": null
+  },
+  {
+    "round": "Round of 16",
+    "match": "M96",
+    "date": "2026-07-07",
+    "time": "20:00",
+    "home": {
+      "placeholder": "W85",
+      "from_match": "M85"
+    },
+    "away": {
+      "placeholder": "W87",
+      "from_match": "M87"
+    },
+    "winner_to": "M100",
+    "loser_to": null
+  },
+  {
+    "round": "Quarter-final",
+    "match": "M97",
+    "date": "2026-07-09",
+    "time": "20:00",
+    "home": {
+      "placeholder": "W89",
+      "from_match": "M89"
+    },
+    "away": {
+      "placeholder": "W90",
+      "from_match": "M90"
+    },
+    "winner_to": "M101",
+    "loser_to": null
+  },
+  {
+    "round": "Quarter-final",
+    "match": "M98",
+    "date": "2026-07-10",
+    "time": "19:00",
+    "home": {
+      "placeholder": "W93",
+      "from_match": "M93"
+    },
+    "away": {
+      "placeholder": "W94",
+      "from_match": "M94"
+    },
+    "winner_to": "M101",
+    "loser_to": null
+  },
+  {
+    "round": "Quarter-final",
+    "match": "M99",
+    "date": "2026-07-11",
+    "time": "21:00",
+    "home": {
+      "placeholder": "W91",
+      "from_match": "M91"
+    },
+    "away": {
+      "placeholder": "W92",
+      "from_match": "M92"
+    },
+    "winner_to": "M102",
+    "loser_to": null
+  },
+  {
+    "round": "Quarter-final",
+    "match": "M100",
+    "date": "2026-07-12",
+    "time": "01:00",
+    "home": {
+      "placeholder": "W95",
+      "from_match": "M95"
+    },
+    "away": {
+      "placeholder": "W96",
+      "from_match": "M96"
+    },
+    "winner_to": "M102",
+    "loser_to": null
+  },
+  {
+    "round": "Semi-final",
+    "match": "M101",
+    "date": "2026-07-14",
+    "time": "19:00",
+    "home": {
+      "placeholder": "W97",
+      "from_match": "M97"
+    },
+    "away": {
+      "placeholder": "W98",
+      "from_match": "M98"
+    },
+    "winner_to": "M104",
+    "loser_to": "M103"
+  },
+  {
+    "round": "Semi-final",
+    "match": "M102",
+    "date": "2026-07-15",
+    "time": "19:00",
+    "home": {
+      "placeholder": "W99",
+      "from_match": "M99"
+    },
+    "away": {
+      "placeholder": "W100",
+      "from_match": "M100"
+    },
+    "winner_to": "M104",
+    "loser_to": "M103"
+  },
+  {
+    "round": "Play-off for third place",
+    "match": "M103",
+    "date": "2026-07-18",
+    "time": "21:00",
+    "home": {
+      "placeholder": "RU101",
+      "from_match": "M101"
+    },
+    "away": {
+      "placeholder": "RU102",
+      "from_match": "M102"
+    },
+    "winner_to": null,
+    "loser_to": null
+  },
+  {
+    "round": "Final",
+    "match": "M104",
+    "date": "2026-07-19",
+    "time": "19:00",
+    "home": {
+      "placeholder": "W101",
+      "from_match": "M101"
+    },
+    "away": {
+      "placeholder": "W102",
+      "from_match": "M102"
+    },
+    "winner_to": null,
+    "loser_to": null
+  }
+]

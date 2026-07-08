@@ -1,0 +1,485 @@
+[
+  {
+    "team": "Spain",
+    "rating": 87.97,
+    "params": {
+      "fifa_points": 99.58,
+      "recent_form": 83.39,
+      "wc_history": 68.9,
+      "squad_quality": 100.0
+    }
+  },
+  {
+    "team": "Argentina",
+    "rating": 78.11,
+    "params": {
+      "fifa_points": 100.0,
+      "recent_form": 40.66,
+      "wc_history": 97.76,
+      "squad_quality": 74.0
+    }
+  },
+  {
+    "team": "France",
+    "rating": 76.27,
+    "params": {
+      "fifa_points": 98.91,
+      "recent_form": 38.77,
+      "wc_history": 99.39,
+      "squad_quality": 68.0
+    }
+  },
+  {
+    "team": "Netherlands",
+    "rating": 76.07,
+    "params": {
+      "fifa_points": 79.44,
+      "recent_form": 38.82,
+      "wc_history": 100.0,
+      "squad_quality": 86.0
+    }
+  },
+  {
+    "team": "England",
+    "rating": 75.09,
+    "params": {
+      "fifa_points": 91.82,
+      "recent_form": 54.06,
+      "wc_history": 56.5,
+      "squad_quality": 98.0
+    }
+  },
+  {
+    "team": "Germany",
+    "rating": 72.93,
+    "params": {
+      "fifa_points": 76.48,
+      "recent_form": 61.21,
+      "wc_history": 90.04,
+      "squad_quality": 64.0
+    }
+  },
+  {
+    "team": "Mexico",
+    "rating": 70.89,
+    "params": {
+      "fifa_points": 68.46,
+      "recent_form": 99.2,
+      "wc_history": 43.9,
+      "squad_quality": 32.0,
+      "host_bonus": 10.0
+    }
+  },
+  {
+    "team": "Brazil",
+    "rating": 66.75,
+    "params": {
+      "fifa_points": 81.48,
+      "recent_form": 23.9,
+      "wc_history": 87.6,
+      "squad_quality": 74.0
+    }
+  },
+  {
+    "team": "Portugal",
+    "rating": 65.6,
+    "params": {
+      "fifa_points": 81.81,
+      "recent_form": 52.17,
+      "wc_history": 50.41,
+      "squad_quality": 78.0
+    }
+  },
+  {
+    "team": "Croatia",
+    "rating": 58.69,
+    "params": {
+      "fifa_points": 73.01,
+      "recent_form": 41.83,
+      "wc_history": 57.93,
+      "squad_quality": 62.0
+    }
+  },
+  {
+    "team": "Morocco",
+    "rating": 58.22,
+    "params": {
+      "fifa_points": 79.7,
+      "recent_form": 67.18,
+      "wc_history": 26.02,
+      "squad_quality": 60.0
+    }
+  },
+  {
+    "team": "Belgium",
+    "rating": 57.73,
+    "params": {
+      "fifa_points": 77.56,
+      "recent_form": 0.0,
+      "wc_history": 73.37,
+      "squad_quality": 80.0
+    }
+  },
+  {
+    "team": "Senegal",
+    "rating": 56.56,
+    "params": {
+      "fifa_points": 67.89,
+      "recent_form": 64.62,
+      "wc_history": 21.75,
+      "squad_quality": 72.0
+    }
+  },
+  {
+    "team": "Uruguay",
+    "rating": 56.25,
+    "params": {
+      "fifa_points": 66.06,
+      "recent_form": 35.03,
+      "wc_history": 69.92,
+      "squad_quality": 54.0
+    }
+  },
+  {
+    "team": "USA",
+    "rating": 56.09,
+    "params": {
+      "fifa_points": 65.76,
+      "recent_form": 28.71,
+      "wc_history": 29.88,
+      "squad_quality": 60.0,
+      "host_bonus": 10.0
+    }
+  },
+  {
+    "team": "Japan",
+    "rating": 55.28,
+    "params": {
+      "fifa_points": 64.15,
+      "recent_form": 62.92,
+      "wc_history": 40.04,
+      "squad_quality": 54.0
+    }
+  },
+  {
+    "team": "Switzerland",
+    "rating": 53.43,
+    "params": {
+      "fifa_points": 62.24,
+      "recent_form": 43.8,
+      "wc_history": 43.7,
+      "squad_quality": 64.0
+    }
+  },
+  {
+    "team": "Norway",
+    "rating": 52.87,
+    "params": {
+      "fifa_points": 46.84,
+      "recent_form": 96.81,
+      "wc_history": 1.83,
+      "squad_quality": 66.0
+    }
+  },
+  {
+    "team": "Canada",
+    "rating": 52.25,
+    "params": {
+      "fifa_points": 47.18,
+      "recent_form": 64.99,
+      "wc_history": 0.81,
+      "squad_quality": 56.0,
+      "host_bonus": 10.0
+    }
+  },
+  {
+    "team": "Colombia",
+    "rating": 50.64,
+    "params": {
+      "fifa_points": 70.26,
+      "recent_form": 37.62,
+      "wc_history": 42.68,
+      "squad_quality": 52.0
+    }
+  },
+  {
+    "team": "Ecuador",
+    "rating": 49.76,
+    "params": {
+      "fifa_points": 53.67,
+      "recent_form": 73.06,
+      "wc_history": 18.29,
+      "squad_quality": 54.0
+    }
+  },
+  {
+    "team": "Türkiye",
+    "rating": 47.99,
+    "params": {
+      "fifa_points": 54.87,
+      "recent_form": 77.24,
+      "wc_history": 1.83,
+      "squad_quality": 58.0
+    }
+  },
+  {
+    "team": "Paraguay",
+    "rating": 46.75,
+    "params": {
+      "fifa_points": 38.19,
+      "recent_form": 86.6,
+      "wc_history": 14.23,
+      "squad_quality": 48.0
+    }
+  },
+  {
+    "team": "Algeria",
+    "rating": 41.82,
+    "params": {
+      "fifa_points": 49.1,
+      "recent_form": 66.61,
+      "wc_history": 11.59,
+      "squad_quality": 40.0
+    }
+  },
+  {
+    "team": "Sweden",
+    "rating": 40.81,
+    "params": {
+      "fifa_points": 38.92,
+      "recent_form": 45.79,
+      "wc_history": 20.53,
+      "squad_quality": 58.0
+    }
+  },
+  {
+    "team": "Australia",
+    "rating": 39.78,
+    "params": {
+      "fifa_points": 50.49,
+      "recent_form": 63.3,
+      "wc_history": 21.34,
+      "squad_quality": 24.0
+    }
+  },
+  {
+    "team": "Austria",
+    "rating": 37.62,
+    "params": {
+      "fifa_points": 53.49,
+      "recent_form": 43.15,
+      "wc_history": 1.83,
+      "squad_quality": 52.0
+    }
+  },
+  {
+    "team": "Korea Republic",
+    "rating": 36.59,
+    "params": {
+      "fifa_points": 52.53,
+      "recent_form": 47.24,
+      "wc_history": 24.59,
+      "squad_quality": 22.0
+    }
+  },
+  {
+    "team": "Saudi Arabia",
+    "rating": 36.19,
+    "params": {
+      "fifa_points": 24.65,
+      "recent_form": 57.52,
+      "wc_history": 12.6,
+      "squad_quality": 50.0
+    }
+  },
+  {
+    "team": "Scotland",
+    "rating": 36.01,
+    "params": {
+      "fifa_points": 37.85,
+      "recent_form": 58.37,
+      "wc_history": 1.83,
+      "squad_quality": 46.0
+    }
+  },
+  {
+    "team": "Côte d'Ivoire",
+    "rating": 35.74,
+    "params": {
+      "fifa_points": 44.09,
+      "recent_form": 30.83,
+      "wc_history": 16.06,
+      "squad_quality": 52.0
+    }
+  },
+  {
+    "team": "Congo DR",
+    "rating": 34.15,
+    "params": {
+      "fifa_points": 33.05,
+      "recent_form": 65.74,
+      "wc_history": 1.83,
+      "squad_quality": 36.0
+    }
+  },
+  {
+    "team": "Uzbekistan",
+    "rating": 32.88,
+    "params": {
+      "fifa_points": 30.44,
+      "recent_form": 89.24,
+      "wc_history": 1.83,
+      "squad_quality": 10.0
+    }
+  },
+  {
+    "team": "IR Iran",
+    "rating": 32.17,
+    "params": {
+      "fifa_points": 57.17,
+      "recent_form": 44.65,
+      "wc_history": 16.87,
+      "squad_quality": 10.0
+    }
+  },
+  {
+    "team": "Jordan",
+    "rating": 31.12,
+    "params": {
+      "fifa_points": 18.64,
+      "recent_form": 100.0,
+      "wc_history": 1.83,
+      "squad_quality": 4.0
+    }
+  },
+  {
+    "team": "Ghana",
+    "rating": 30.79,
+    "params": {
+      "fifa_points": 11.85,
+      "recent_form": 43.7,
+      "wc_history": 25.61,
+      "squad_quality": 42.0
+    }
+  },
+  {
+    "team": "Panama",
+    "rating": 28.7,
+    "params": {
+      "fifa_points": 43.81,
+      "recent_form": 63.0,
+      "wc_history": 0.0,
+      "squad_quality": 8.0
+    }
+  },
+  {
+    "team": "Tunisia",
+    "rating": 27.91,
+    "params": {
+      "fifa_points": 33.38,
+      "recent_form": 38.82,
+      "wc_history": 15.45,
+      "squad_quality": 24.0
+    }
+  },
+  {
+    "team": "Czechia",
+    "rating": 27.79,
+    "params": {
+      "fifa_points": 38.25,
+      "recent_form": 43.08,
+      "wc_history": 1.83,
+      "squad_quality": 28.0
+    }
+  },
+  {
+    "team": "New Zealand",
+    "rating": 27.56,
+    "params": {
+      "fifa_points": 0.0,
+      "recent_form": 88.32,
+      "wc_history": 7.93,
+      "squad_quality": 14.0
+    }
+  },
+  {
+    "team": "South Africa",
+    "rating": 24.07,
+    "params": {
+      "fifa_points": 25.4,
+      "recent_form": 51.34,
+      "wc_history": 9.55,
+      "squad_quality": 10.0
+    }
+  },
+  {
+    "team": "Egypt",
+    "rating": 23.95,
+    "params": {
+      "fifa_points": 47.66,
+      "recent_form": 31.13,
+      "wc_history": 1.02,
+      "squad_quality": 16.0
+    }
+  },
+  {
+    "team": "Bosnia and Herzegovina",
+    "rating": 22.16,
+    "params": {
+      "fifa_points": 18.55,
+      "recent_form": 40.16,
+      "wc_history": 7.93,
+      "squad_quality": 22.0
+    }
+  },
+  {
+    "team": "Haiti",
+    "rating": 21.51,
+    "params": {
+      "fifa_points": 2.91,
+      "recent_form": 59.31,
+      "wc_history": 1.83,
+      "squad_quality": 22.0
+    }
+  },
+  {
+    "team": "Iraq",
+    "rating": 19.84,
+    "params": {
+      "fifa_points": 28.37,
+      "recent_form": 39.14,
+      "wc_history": 1.83,
+      "squad_quality": 10.0
+    }
+  },
+  {
+    "team": "Cabo Verde",
+    "rating": 19.38,
+    "params": {
+      "fifa_points": 15.88,
+      "recent_form": 41.81,
+      "wc_history": 1.83,
+      "squad_quality": 18.0
+    }
+  },
+  {
+    "team": "Curaçao",
+    "rating": 19.36,
+    "params": {
+      "fifa_points": 3.19,
+      "recent_form": 50.42,
+      "wc_history": 1.83,
+      "squad_quality": 22.0
+    }
+  },
+  {
+    "team": "Qatar",
+    "rating": 8.5,
+    "params": {
+      "fifa_points": 29.04,
+      "recent_form": 4.36,
+      "wc_history": 0.61,
+      "squad_quality": 0.0
+    }
+  }
+]
